@@ -1,4 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { projects } from "@/lib/projects";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/")({
     links: [
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
       },
       {
         rel: "stylesheet",
@@ -30,45 +31,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
-
-const projects = [
-  {
-    span: "md:col-span-7",
-    offset: "",
-    height: "h-[500px]",
-    num: "01",
-    tag: "Web Design / Brand Identity",
-    title: "Lumina Architecture",
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBf48h9aLYGDMCir7i-DRGTF6M8opkkhhPuAe97pQFUPockrZ00VioJ1d0-4lLQmjXajDvLsGEWlI9iej3Z1wuWjfnf9TxLzzfGwIUxmS6EvyrseEoh1Fi3jeLbCrktbGb61wrnlernVjWS6r9Lo1zA-ABhyClodbe_gapSPgACGKlbOuUw4t0ZQSqg0mLdDDbs3y2Gunfz0PI9eb6V1i5qRpRlAaC1OXbP2HH71ph7n5E0xfM4jZwXjZibXlet0ruMSomK8n9SDi7_",
-  },
-  {
-    span: "md:col-span-5",
-    offset: "md:mt-24",
-    height: "h-[400px]",
-    num: "02",
-    tag: "Packaging / Visual Identity",
-    title: "Onyx Skincare",
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBeoMZnVSRmonY8nAZ90t58lSr_xgMRuw7sH30BIpr0tH8rgPrSVUQoeviESp2M-9hB-pmmph2M8K7nW0iwI4ezAg-GgKP689PODCv3Nle0-h2_ibH_SbyB8wRr82HF6QJk9IQLo8pTRq0NcVS3qgZOm3ubZhdmhxWs6GwcBc8Hd2uzkb6mDEHhUWknpShMn0JFwoWSvrmQ2TcIjT_MqAqnyx5Hd9Nrh1sU-KUadyff6HsyrxwgZFssKlLwMI1oq4RzlNLatu8oJFlM",
-  },
-  {
-    span: "md:col-span-5",
-    offset: "",
-    height: "h-[400px]",
-    num: "03",
-    tag: "UI/UX / Product Design",
-    title: "Quantum Dash",
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuDpTWTdppQaeGNtvINRfGfrenxduoXo7nHtjXzTemNHx8KC1y_2-pnVJsGUqb9KisilwOwj0Yqtqb3PofVZeGdr9U0hglBnsW-roeZ47zNsoWaS4IfCKyClyzD2axSTUiNtWtwX3OTP5lAHZldvsFoVZ88Tyx_VHM_qEG_k2lmRdHHhwrKmPNJglDY-pjKaVxrMWYyw5H-wlSzfkP5X649dY6DeCVBthozS41HLXVvYz5heqHJBiMEhI3OFovm15UR1kTRA2EBaoX3l",
-  },
-  {
-    span: "md:col-span-7",
-    offset: "",
-    height: "h-[500px]",
-    num: "04",
-    tag: "Art Direction / Experimental",
-    title: "Fluid Motion",
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCO_tZg96T1aVX9k25ZGSKf10x2sOOg4jDYebHmm0d65eIDAA5SK7Dq0TL-kC5xYzSi3z29jSK18Daxul9qbx3Ajryzij81DkA5btgYp_pcP3wtJErpon_-KlP4b0uRWyOeO6ldpSgsyNv4SI8uClru6bJvrz6zq63-S3jbA7Ls4hd0FXks6rCcrNetGZFgqX_luq7lxnpCFgMRfswCw-69kXVN2N_PYlFVZbnx2b1TIoZVDbRr3FMA8N6iMmBpXmYCyRnOsmvXimI0",
-  },
-];
 
 const disciplines = [
   { title: "Art Direction", desc: "Global Campaigns & Identity" },
@@ -82,8 +44,8 @@ function Index() {
     <div className="overflow-x-hidden">
       {/* Top Nav */}
       <header className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-8 flex items-center justify-between">
-        <a href="#home" className="font-display text-2xl text-primary tracking-tight">
-          Studio<span className="italic">.</span>
+        <a href="#home" className="font-display text-2xl font-extrabold text-primary tracking-tight">
+          Studio<span className="text-on-surface-variant">.</span>
         </a>
         <nav className="hidden md:flex items-center gap-10 font-label-bold uppercase text-primary">
           <a href="#work" className="hover:opacity-60 transition-opacity">Work</a>
@@ -112,7 +74,7 @@ function Index() {
             </div>
             <h1 className="font-display-xl-mobile md:font-display-xl text-primary max-w-5xl">
               Crafting digital{" "}
-              <span className="text-on-surface-variant italic">excellence</span> through
+              <span className="text-on-surface-variant">excellence</span> through
               minimalist design.
             </h1>
             <p className="font-body-lg text-on-surface-variant max-w-2xl">
@@ -150,13 +112,18 @@ function Index() {
               href="#work"
               className="font-label-bold uppercase text-primary border-b border-primary"
             >
-              View all projects (12)
+              View all projects ({projects.length})
             </a>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter">
             {projects.map((p) => (
-              <div key={p.num} className={`${p.span} ${p.offset} group cursor-pointer`}>
+              <Link
+                key={p.num}
+                to="/work/$slug"
+                params={{ slug: p.slug }}
+                className={`${p.span} ${p.offset} group cursor-pointer block`}
+              >
                 <div className="overflow-hidden border border-outline mb-6">
                   <div
                     className={`${p.height} w-full transform group-hover:scale-105 transition-transform duration-700 bg-cover bg-center`}
@@ -174,7 +141,7 @@ function Index() {
                     arrow_forward
                   </span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
@@ -227,6 +194,14 @@ function Index() {
                   </div>
                 ))}
               </div>
+              <a
+                href="/resume.pdf"
+                download
+                className="inline-flex items-center gap-3 font-label-bold uppercase bg-midnight-gradient text-on-primary px-8 py-4 transition-transform active:scale-95"
+              >
+                <span className="material-symbols-outlined text-base">download</span>
+                Download Resume
+              </a>
             </div>
           </div>
         </section>
@@ -241,7 +216,7 @@ function Index() {
               <div className="space-y-4">
                 <p className="font-label-bold uppercase text-primary">Connect</p>
                 <h2 className="font-headline-lg text-primary">
-                  Let's build something <span className="italic">remarkable</span>.
+                  Let's build something <span className="text-on-surface-variant">remarkable</span>.
                 </h2>
               </div>
               <p className="font-body-lg text-on-surface-variant max-w-md">
@@ -312,12 +287,55 @@ function Index() {
         </section>
       </main>
 
-      <footer className="border-t border-outline-variant mt-section-gap">
-        <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-12 flex flex-col md:flex-row justify-between items-center gap-4">
-          <span className="font-display text-xl text-primary">Studio<span className="italic">.</span></span>
-          <span className="font-caption uppercase text-on-surface-variant">
-            © {new Date().getFullYear()} — Crafted with intention.
-          </span>
+      <footer className="border-t border-outline-variant mt-section-gap bg-surface-container-low">
+        <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-3 gap-10 items-start">
+          <div className="space-y-4">
+            <span className="font-display text-2xl font-extrabold text-primary">
+              Studio<span className="text-on-surface-variant">.</span>
+            </span>
+            <p className="font-body-md text-on-surface-variant max-w-xs">
+              Available for select engagements worldwide.
+            </p>
+          </div>
+          <div className="space-y-4">
+            <p className="font-label-bold uppercase text-primary">Resume</p>
+            <p className="font-body-md text-on-surface-variant">
+              A concise overview of my experience, capabilities, and selected clients.
+            </p>
+            <a
+              href="/resume.pdf"
+              download
+              className="inline-flex items-center gap-2 font-label-bold uppercase text-primary border-b border-primary"
+            >
+              <span className="material-symbols-outlined text-base">download</span>
+              Download CV (PDF)
+            </a>
+          </div>
+          <div className="space-y-4 md:text-right">
+            <p className="font-label-bold uppercase text-primary">Contact</p>
+            <a
+              href="mailto:hello@studio-portfolio.com"
+              className="block font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            >
+              hello@studio-portfolio.com
+            </a>
+            <a
+              href="tel:+12345678900"
+              className="block font-body-md text-on-surface-variant hover:text-primary transition-colors"
+            >
+              +1 234 567 8900
+            </a>
+          </div>
+        </div>
+        <div className="border-t border-outline-variant">
+          <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-6 flex justify-between items-center">
+            <span className="font-caption uppercase text-on-surface-variant">
+              © {new Date().getFullYear()} Studio Portfolio
+            </span>
+            <span className="font-caption uppercase text-on-surface-variant">
+              Crafted with intention.
+            </span>
+          </div>
         </div>
       </footer>
     </div>
