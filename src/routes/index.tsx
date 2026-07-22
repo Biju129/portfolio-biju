@@ -4,19 +4,19 @@ import { projects } from "@/lib/projects";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Studio Portfolio — Creative Director" },
+      { title: "Biju's Portfolio — Creative Director, Freelancer, Digital Marketer" },
       {
-        name: "description",
+        name: "Biju Krishnan — Creative Artist, Freelancer",
         content:
-          "Multi-disciplinary Creative Director building premium visual identities and high-performance digital experiences for elite global brands.",
+          "Creating meaningful digital experiences through thoughtful design.",
       },
-      { property: "og:title", content: "Studio Portfolio — Creative Director" },
+      { property: "og:title", content: "Biju's Portfolio — Creative Director, Freelancer, Digital Marketer" },
       {
         property: "og:description",
-        content: "Crafting digital excellence through minimalist design.",
+        content: "Crafting digital excellence with a focus on user-centered design.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "freelancer" },
     ],
     links: [
       {
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/")({
 });
 
 const disciplines = [
-  { title: "Art Direction", desc: "Global Campaigns & Identity" },
+  { title: "Art Direction", desc: "Design & Identity" },
   { title: "UX Strategy", desc: "Complex Systems & Interfaces" },
   { title: "Interaction", desc: "Motion & Digital Products" },
   { title: "Consulting", desc: "Brand Positioning & Growth" },
@@ -45,7 +45,7 @@ function Index() {
       {/* Top Nav */}
       <header className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-8 flex items-center justify-between">
         <a href="#home" className="font-display text-2xl font-extrabold text-primary tracking-tight">
-          Studio<span className="text-on-surface-variant">.</span>
+          Biju's Space<span className="text-on-surface-variant">.</span>
         </a>
         <nav className="hidden md:flex items-center gap-10 font-label-bold uppercase text-primary">
           <a href="#work" className="hover:opacity-60 transition-opacity">Work</a>
@@ -73,13 +73,12 @@ function Index() {
               Available for Work
             </div>
             <h1 className="font-display-xl-mobile md:font-display-xl text-primary max-w-5xl">
-              Crafting digital{" "}
-              <span className="text-on-surface-variant">excellence</span> through
-              minimalist design.
+              Crafting Digital{" "}
+              <span className="text-on-surface-variant">Excellence</span> Through Development & Design.
             </h1>
             <p className="font-body-lg text-on-surface-variant max-w-2xl">
               A multi-disciplinary Creative Director focused on building premium visual
-              identities and high-performance digital experiences for elite global brands.
+              identities and high-performance digital experience.
             </p>
             <div className="pt-8 flex flex-col sm:flex-row gap-4">
               <a
@@ -106,7 +105,7 @@ function Index() {
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
             <div className="space-y-4">
               <p className="font-label-bold uppercase text-primary">Selected Works</p>
-              <h2 className="font-headline-lg text-primary">Featured Case Studies</h2>
+              <h2 className="font-headline-lg text-primary">Featured Works</h2>
             </div>
             <a
               href="#work"
@@ -148,18 +147,18 @@ function Index() {
 
         {/* About */}
         <section id="about" className="bg-surface-container-low py-section-gap">
-          <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <div className="max-w-[1980px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
             <div className="lg:col-span-5 relative order-2 lg:order-1">
               <div className="border border-primary p-4">
                 <img
-                  className="w-full grayscale h-[600px] object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXx7g8q5dxplQ_XIaIH4E8jX1akorjFXSBdve61D4zqfin3cSRvBr-W-gFMgnUEtq6YdO2utW0O3Jy5GIyT3yGGTduT33WypwMPE2uM3NTEnhXK0ROTuMWBTFHnOSIy92mqVh0qzMhltI3DsSk0NzBVxlGZZHbSYX2e2u7Z1tWYlqM1ZhIo3HeR3xetaPmE1i5hNVc6Of-ufrPXd1SiRLBC1GoJVplKP704EviJ1Zt2KWWmkP4FfMm2aDJt0colkeXyyEDHM9myBse"
+                  className="w-full grayscale h-[800px] object-cover"
+                  src="/images/image 1.png"
                   alt="Creative Director portrait"
                 />
               </div>
               <div className="absolute -bottom-8 -right-8 w-48 h-48 bg-midnight-gradient p-8 flex items-center justify-center text-center">
                 <span className="font-headline-md text-on-primary">
-                  10+
+                  4+
                   <br />
                   <span className="font-caption uppercase">Years of Impact</span>
                 </span>
@@ -176,14 +175,13 @@ function Index() {
                 <p>
                   I specialize in creating visual narratives that bridge the gap between
                   human emotion and digital precision. My approach is rooted in the
-                  philosophy that "less is more," ensuring that every pixel serves a
+                  philosophy that "Less Is More," ensuring that every pixel serves a
                   purpose.
                 </p>
                 <p>
-                  With a decade of experience across London, New York, and Tokyo, I've
-                  partnered with venture-backed startups and Fortune 500 companies to
-                  redefine their digital presence through meticulous craftsmanship and
-                  intellectual design.
+                  With half-decade experience across Indian Emotional Advertisements,I've
+                  partnered with venture-backed startups redefine their digital presence through 
+                  meticulous craftsmanship and intellectual design.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-8 pt-6">
@@ -225,8 +223,8 @@ function Index() {
               </p>
               <div className="space-y-6 pt-4">
                 {[
-                  { icon: "mail", label: "hello@studio-portfolio.com" },
-                  { icon: "call", label: "+1 234 567 8900" },
+                  { icon: "mail", label: "bijukrish03@gmail.com" },
+                  { icon: "call", label: "+91 9789387794" },
                 ].map((c) => (
                   <div key={c.icon} className="flex items-center gap-4 group cursor-pointer">
                     <div className="w-12 h-12 flex items-center justify-center border border-outline text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
@@ -251,8 +249,8 @@ function Index() {
                 }}
               >
                 {[
-                  { label: "FULL NAME", type: "text", ph: "John Doe" },
-                  { label: "EMAIL ADDRESS", type: "email", ph: "john@example.com" },
+                  { label: "FULL NAME", type: "text", ph: "Biju K" },
+                  { label: "EMAIL ADDRESS", type: "email", ph: "bijukrish03@gmail.com" },
                 ].map((f) => (
                   <div key={f.label} className="space-y-2">
                     <label className="font-label-bold uppercase text-primary block">
@@ -314,26 +312,26 @@ function Index() {
           <div className="space-y-4 md:text-right">
             <p className="font-label-bold uppercase text-primary">Contact</p>
             <a
-              href="mailto:hello@studio-portfolio.com"
+              href="mailto:bijukrish03@gmail.com"
               className="block font-body-md text-on-surface-variant hover:text-primary transition-colors"
             >
-              hello@studio-portfolio.com
+              bijukrish03@gmail.com
             </a>
             <a
-              href="tel:+12345678900"
+              href="tel:+91 9789387794"
               className="block font-body-md text-on-surface-variant hover:text-primary transition-colors"
             >
-              +1 234 567 8900
+              +91 97893 87794
             </a>
           </div>
         </div>
         <div className="border-t border-outline-variant">
           <div className="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-6 flex justify-between items-center">
             <span className="font-caption uppercase text-on-surface-variant">
-              © {new Date().getFullYear()} Studio Portfolio
+              © {new Date().getFullYear()} Biju's Studio
             </span>
             <span className="font-caption uppercase text-on-surface-variant">
-              Crafted with intention.
+              Crafted with instinct.
             </span>
           </div>
         </div>
