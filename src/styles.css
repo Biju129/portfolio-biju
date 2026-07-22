@@ -14,8 +14,8 @@
   --color-outline: var(--outline);
   --color-outline-variant: var(--outline-variant);
 
-  --font-display: "Instrument Serif", serif;
-  --font-body: "Inter", sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
 
   --text-display-xl: 96px;
   --text-display-xl--line-height: 1.05;
@@ -55,31 +55,36 @@
     color: var(--on-background);
     font-family: var(--font-body);
   }
-  h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.02em; }
+  h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.03em; }
 }
 
 @utility font-display-xl {
   font-family: var(--font-display);
   font-size: 96px;
+  font-weight: 800;
   line-height: 1.02;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
 }
 @utility font-display-xl-mobile {
   font-family: var(--font-display);
   font-size: 56px;
+  font-weight: 800;
   line-height: 1.05;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 @utility font-headline-lg {
   font-family: var(--font-display);
   font-size: 56px;
+  font-weight: 700;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 @utility font-headline-md {
   font-family: var(--font-display);
   font-size: 28px;
+  font-weight: 700;
   line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 @utility font-body-lg { font-size: 18px; line-height: 1.6; }
 @utility font-body-md { font-size: 16px; line-height: 1.6; }
